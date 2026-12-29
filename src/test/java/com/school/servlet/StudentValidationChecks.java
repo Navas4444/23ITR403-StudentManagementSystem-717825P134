@@ -9,7 +9,6 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * AI-assisted validation checks generated with ChatGPT Codex.
  * Run from the project root on JDK 17 or 21, without Tomcat or MySQL:
  * mvn test-compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.classpathScope=test -Dexec.mainClass=com.school.servlet.StudentValidationChecks
  * Or run this class as a Java application in Eclipse.
